@@ -1,6 +1,7 @@
 # GSA-Model v7.5: Gravity, Cosmology, Quantum Mechanics, and Gauge Structure as Asymptotic Limits of a Causal Hysteresis Network
-[![DOI](https://zenodo.org)](https://doi.org)
 
+[![DOI](https://zenodo.org)](https://doi.org)
+10.5281/zenodo.24888008
 
 **Author:** Anton V. Kimberg (Rostov-on-Don, Russia)  
 **Version:** v7.5 (2026) | **Status:** Theoretical Preprint (All Rights Reserved)
