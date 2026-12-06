@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or reference this theoretical model, please cite it as below."
+type: software
+authors:
+  - family-names: "Kimberg"
+    given-names: "Anton V."
+title: "GSA-Model v7.5: Gravity, Cosmology, Quantum Mechanics, and Gauge Structure as Asymptotic Limits of a Causal Hysteretic Network"
+version: 7.5.0
+date-released: 2026-12-06
+# doi: 10.5281/zenodo.XXXXXXX
+keywords:
+  - "quantum-gravity"
+  - "emergent-gravity"
+  - "causal-sets"
+  - "theoretical-physics"
+  - "clifford-algebra"
+  - "fpga"
+  - "o1-complexity"
+abstract: "A discrete causal dynamical system (GSA-Model v7.5 — Hysteretic Network with Asymmetric Scales) defined on a Planck-scale Poisson graph with O(1) per-tick computational complexity, deriving classical and relativistic gravity, cosmological inflation, quantum mechanics (real Dirac-Majorana Cl(3,1)), and Standard Model gauge symmetries as unified asymptotic limits."
